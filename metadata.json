@@ -1,0 +1,7 @@
+{
+  "name": "Ojas: Your Smart Indian Kitchen Assistant",
+  "description": "Ojas is an AI-powered recipe assistant that suggests personalized Indian vegetarian meals based on the ingredients you have. Features step-by-step cooking guidance, a shopping list generator, and dietary filters.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
